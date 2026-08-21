@@ -21,10 +21,6 @@ mobile technologies.
 
 **Tools:** Git, GitHub, VS Code
 
-### Projects
-
-- **CareCampus** – Mental Wellness Platform
-- **Restaurant Self-Ordering System** – Web-Based Ordering Platform
 
 ### Connect With Me
 
