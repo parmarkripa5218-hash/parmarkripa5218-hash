@@ -1,27 +1,27 @@
 # Hi, I'm Kripa Parmar 👋
 
-🎓 MCA Student at GLS University  
-💻 Software Developer | Full-Stack Developer
+**MCA Student at GLS University · AI/ML & Full-Stack Development**
 
-### About Me
+I build web and mobile apps, and I'm especially interested in using AI to help people find and understand information. I enjoy working across the stack, from designing the interface to building the APIs behind it.
 
-I'm an MCA student interested in software and full-stack development. 
-I enjoy building practical applications and exploring modern web and 
-mobile technologies.
+I'm currently building a web app with the **MERN stack** (MongoDB, Express.js, React, and Node.js).
 
-### Tech Stack
+## Featured Projects
 
-**Languages:** JavaScript, Python, Java, HTML, CSS
+### DocuChat · AI Document & General Chatbot
 
-**Full-Stack:** React, Node.js, Express.js, MongoDB
+DocuChat lets you ask questions about an uploaded PDF or start a general conversation. I used retrieval-augmented generation (RAG) to find relevant passages and generate answers with page references.
 
-**Mobile & Backend:** Flutter, Firebase
+`Python` `FastAPI` `Streamlit` `FastEmbed` `ChromaDB` `Gemini API` `SQLite`
 
-**Database:** MySQL
+### Care Campus · Mental Wellness Platform
 
-**Tools:** Git, GitHub, VS Code
+I built Care Campus to give students a dedicated space for mental wellness on their phones.
 
+`Flutter` `Firebase`
 
-### Connect With Me
+## Let's Connect
 
-- LinkedIn: [Kripa Parmar](https://www.linkedin.com/in/kripa-parmar-1816b83ab)
+I'm open to opportunities in AI/ML and full-stack development.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/kripa-parmar-1816b83ab)
